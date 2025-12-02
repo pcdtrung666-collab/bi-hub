@@ -1,0 +1,186 @@
+local ScreenGui = Instance.new("ScreenGui")
+local ImageButton = Instance.new("ImageButton")
+local UICorner = Instance.new("UICorner")
+
+ScreenGui.Parent = game.CoreGui
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+ImageButton.Parent = ScreenGui
+ImageButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ImageButton.BorderSizePixel = 0
+ImageButton.Position = UDim2.new(0.10615778, 0, 0.16217947, 0)
+ImageButton.Size = UDim2.new(0, 40, 0, 40)
+ImageButton.Draggable = true
+ImageButton.Image = "http://www.roblox.com/asset/?id=83753056472626"
+
+UICorner.CornerRadius = UDim.new(1, 10)
+UICorner.Parent = ImageButton
+
+ImageButton.MouseButton1Down:Connect(function()
+    game:GetService("VirtualInputManager"):SendKeyEvent(true, Enum.KeyCode.End, false, game)
+end)
+
+local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
+repeat wait() until game:IsLoaded()
+local Window = Fluent:CreateWindow({
+    Title = "bi hub dz ",
+    SubTitle = "Blox Fruit",
+    TabWidth = 157,
+    Size = UDim2.fromOffset(500, 300),
+    Acrylic = true,
+    Theme = "Amethyst",
+    MinimizeKey = Enum.KeyCode.End
+})
+local Tabs = {
+        Main0=Window:AddTab({ Title="Thong Tin bi dz nhat haha" }),
+        Main1=Window:AddTab({ Title="Script BloxFruits 1" }),
+        Main2=Window:AddTab({ Title="Script kaitun" }),
+        Main3=Window:AddTab({ Title="Script pvp" }),
+        Main4=Window:AddTab({ Title="Script nhat ruong" }),
+        
+}0
+    Tabs.Main0:AddButton({
+    Title = "TIKTOK",
+    Description = "Bidz Hub",
+    Callback = function()
+        setclipboard("https://www.tiktok.com/@bihubdzvcllang=vi-VN")
+    end
+})
+
+ 
+    Tabs.Main1:AddButton({
+    Title="",
+    Description="ak gaming",
+    Callback=function()
+ 	  getgenv().Team = "Pirates"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Teddyseetink/AkGamingEz/refs/heads/main/AkGaming-V3"))()
+   end
+})
+Tabs.Main1:AddButton({
+    Title="banana hub mien phi ",
+    Description="",
+    Callback=function()
+ 	  loadstring(game:HttpGet("https://raw.githubusercontent.com/AnhTuanDzai-Hub/Banana-Hub/refs/heads/main/Banana-Free.lua"))()
+  end
+})
+Tabs.Main1:AddButton({
+    Title="rubu v3 VN ",
+    Description="",
+    Callback=function()
+ 	  loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/RubuRoblox/refs/heads/main/RuBuRzVn"))()
+  end
+})
+Tabs.Main1:AddButton({
+    Title="",
+    Description="min ce gm",
+    Callback=function()
+          loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/Min/refs/heads/main/MinCE"))()
+  end
+})
+Tabs.Main1:AddButton({
+    Title="tboy kaitun mien phi",
+    Description="",
+    Callback=function()
+          loadstring(game:HttpGet("https://raw.githubusercontent.com/TBoyRoblox727/TBoyRobloxYT/refs/heads/main/bloxfruit-kaitan-main.lua"))()
+  end
+})
+Tabs.Main1:AddButton({
+    Title="MARU fake",
+    Description="",
+    Callback=function()
+ 	  getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/KimP/refs/heads/main/MaruHub"))()
+  end
+})
+Tabs.Main1:AddButton({
+    Title="tsou hub mien phi ",
+    Description="",
+    Callback=function()
+ 	  loadstring(game:HttpGet("https://raw.githubusercontent.com/Tsuo7/TsuoHub/main/Tsuoscripts"))()
+  end
+})
+Tabs.Main1:AddButton({
+    Title="xeter hub v2",
+    Description="",
+    Callback=function()
+ 	  getgenv().Version = "V2"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/Loader/main/Xeter.lua"))()
+   end
+})
+Tabs.Main1:AddButton({
+    Title="blue X",
+    Description="",
+    Callback=function()
+ 	  loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))() 
+   end
+})
+Tabs.Main1:AddButton({
+    Title="trau hub",
+    Description="",
+    Callback=function()
+ 	  loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/TrauHub/refs/heads/main/TrauTX"))()
+   end
+})
+Tabs.Main1:AddButton({
+    Title="master hub",
+    Description="",
+    Callback=function()
+ 	  loadstring(game:HttpGet("https://raw.githubusercontent.com/obfmoonsec/Masterhub/refs/heads/main/obf"))()
+   end
+})
+Tabs.Main1:AddButton({
+    Title="j97 hub",
+    Description="",
+    Callback=function()
+ 	  loadstring(game:HttpGet("https://raw.githubusercontent.com/kimprobloxdz/Jack-J97/refs/heads/main/Jack-J97.txt"))
+   end
+})
+Tabs.Main1:AddButton({
+    Title="bap red hub",
+    Description="",
+    Callback=function()
+ 	 loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/BapRed/main/BapRedHub"))()
+   end
+})
+Tabs.Main1:AddButton({
+    Title="rubu v5",
+    Description="",
+    Callback=function()
+ 	 loadstring(game:HttpGet("https://raw.githubusercontent.com/Bubu2k/Rubutv/refs/heads/main/rubuhubv5.lua"))()
+   end
+Tabs.Main1:AddButton({
+    Title="gravity hub",
+    Description="r",
+    Callback=function()
+ 	 loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
+   end
+})
+Tabs.Main1:AddButton({
+    Title="ngoc bong",
+    Description="r",
+    Callback=function()
+ 	 getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ngocbonggaming/script/refs/heads/main/NgocBongVn.lua"))()
+   end
+})
+Tabs.Main2:AddButton({
+    Title="kaitun",
+    Description="",
+    Callback=function()
+ 	 loadstring(game:HttpGet("https://raw.githubusercontent.com/TRANDUYTHINH/scriptdt/refs/heads/main/7bc2bab10110ef77%20(1).lua"))()
+   end
+})
+Tabs.Main3:AddButton({
+    Title="scrip pvp menu",
+    Description="",
+    Callback=function()
+         loadstring(game:HttpGet("https://raw.githubusercontent.com/ParadozCode/CentuDox-Hub-Paradoz-Hub/refs/heads/main/CentudoxLoader.xyz", true))()
+   end
+})
+Tabs.Main4:AddButton({
+    Title="nhat ruong hnc",
+    Description="",
+    Callback=function()
+         loadstring(game:HttpGet("https://raw.githubusercontent.com/hnc-roblox/HNC_Hub.Super.Chest/refs/heads/main/ChestBypass.lua"))()
+   end
+})
